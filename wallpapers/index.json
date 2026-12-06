@@ -1,3 +1,4 @@
 [
- {"file": "shot.jpg", "name": "Выстрел"}
+ {"file": "shot.jpg", "name": "Выстрел"},
+ {"file": "newyear.jpg", "name": "Новый год", "season": "newyear"}
 ]
